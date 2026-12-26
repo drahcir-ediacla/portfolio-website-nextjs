@@ -219,13 +219,20 @@ type CustomMDXProps = MDXRemoteProps & {
   components?: typeof components;
 };
 
-export function CustomMDX({ components: extraComponents, ...rest }: CustomMDXProps) {
+export function CustomMDX({ components: extraComponents, options, ...rest }: CustomMDXProps) {
   return (
     <MDXRemote
       {...rest}
+      options={{
+        // next-mdx-remote v6 blocks JS expressions unless this is turned off.
+        // Portfolio MDX is static content, so keep the secure default.
+        blockJS: true,
+        blockDangerousJS: true,
+        ...options,
+      }}
       components={{
         ...components,
-        ...(extraComponents ?? {}), // ✅ works even if null
+        ...(extraComponents ?? {}),
       }}
     />
   );
