@@ -113,7 +113,7 @@ const about: About = {
     experiences: [
       {
         company: "FIRST G OUTSOURCING INC.",
-        timeframe: "March 2025 - Present",
+        timeframe: "July 2025 - Present",
         role: "Freelance Web Developer",
         achievements: [
           <>
@@ -138,7 +138,7 @@ const about: About = {
       },
       {
         company: "QROAD",
-        timeframe: "Jan 2023 - Jan 2025",
+        timeframe: "Jan 2023 - Apr 2025",
         role: "Full Stack Web Developer, UI Designer",
         achievements: [
           <>
