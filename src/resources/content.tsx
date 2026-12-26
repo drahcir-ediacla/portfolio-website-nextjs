@@ -21,7 +21,7 @@ const person: Person = {
 
 const newsletter: Newsletter = {
   display: true,
-  title: <>Subscribe to {person.firstName}'s Newsletter</>,
+  title: <>Subscribe to {person.firstName}&apos;s Newsletter</>,
   description: <>My weekly newsletter about creativity and engineering</>,
 };
 
@@ -72,7 +72,7 @@ const home: Home = {
   },
   subline: (
     <>
-      I'm Richard, a FullStack Web Developer with Graphics Design experience focused on clean code, intuitive design,
+      I&apos;m Richard, a FullStack Web Developer with Graphics Design experience focused on clean code, intuitive design,
       <br /> and impactful solutions that bring ideas to life.
     </>
   ),
@@ -99,7 +99,7 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        I'm Richard, a FullStack Web Developer with a passion for creating solutions that balance functionality,
+        I&apos;m Richard, a FullStack Web Developer with a passion for creating solutions that balance functionality,
         performance, and design. With hands-on experience across frontend and backend technologies,
         I specialize in building responsive, user-friendly applications that solve real problems.
         Whether it’s designing smooth interfaces, developing robust APIs, or optimizing databases,
